@@ -1,0 +1,37 @@
+spring:
+  config:
+    name: fifthproject
+  datasource:
+    url: jdbc:h2:mem:testdb
+    username: sa
+    password: 
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: h2
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+server:
+  port: 8080
+
+# JWT настройки
+jwt:
+  secret: myVerySecretKeyThatIsLongEnoughForJWTAlgorithmSecurityRequirements123456789
+  expiration: 86400
+
+# Логирование
+logging:
+  level:
+    com.example.fifthproject: DEBUG
+    org.springframework.security: DEBUG
+
+
+
+
